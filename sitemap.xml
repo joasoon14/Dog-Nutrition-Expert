@@ -23,6 +23,9 @@
     <url>
         <loc>https://dognutritionexpert.eu/privacy/</loc>
     </url>
+    <url>
+        <loc>https://dognutritionexpert.eu/for-dog-owners/before-getting-a-dog/</loc>
+    </url>
 
     <!-- German -->
     <url>
@@ -46,6 +49,9 @@
     <url>
         <loc>https://dognutritionexpert.eu/de/privacy/</loc>
     </url>
+    <url>
+        <loc>https://dognutritionexpert.eu/de/for-dog-owners/before-getting-a-dog/</loc>
+    </url>
 
     <!-- Estonian -->
     <url>
@@ -68,6 +74,9 @@
     </url>
     <url>
         <loc>https://dognutritionexpert.eu/et/privacy/</loc>
+    </url>
+    <url>
+        <loc>https://dognutritionexpert.eu/et/for-dog-owners/before-getting-a-dog/</loc>
     </url>
 
 </urlset>
